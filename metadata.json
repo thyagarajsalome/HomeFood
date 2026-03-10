@@ -1,0 +1,5 @@
+{
+  "name": "HomeFood - Hyperlocal Apartment Marketplace",
+  "description": "A secure, community-driven marketplace for homemade food exclusively for apartment residents.",
+  "requestFramePermissions": ["geolocation"]
+}
